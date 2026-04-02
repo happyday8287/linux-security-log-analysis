@@ -1,20 +1,19 @@
-## Linux Log Analysis
+Linux Log Analysis
 
-##Objective:
-
+Objective:
 Identify suspicious login activity from system logs
 
-## Findings:
+Findings:
 
-* Multiple failed login attempts detected
-* Repeated access attempts from a single IP: 192.168.1.100
-* Possible brute force attack pattern
+- Multiple failed login attempts detected
+- Repeated access attempts from a single IP: 192.168.1.100
+- Possible brute force attack pattern
 
-## Commands Used:
+Commands Used:
 
 grep "Failed password" auth.log
 grep "Invalid user" auth.log
 
-## Conclusion:
+Conclusion:
 
 The log shows repeated failed login attempts from the same IP address, which may indicate a brute-force attack attempt.
